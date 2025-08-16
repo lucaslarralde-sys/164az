@@ -1,0 +1,1 @@
+Opcional: 'hero-poster.jpg' para el poster del video.
